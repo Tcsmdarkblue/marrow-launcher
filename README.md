@@ -4,7 +4,7 @@
 
 <p align="center"><img src="pictures/home.png" width="860" alt="The Home screen, with Play, Open files and Delete"></p>
 
-> **No download yet.** The first version is still being tested. It will appear under [Releases](../../releases).
+> **Test version.** You can [download it](../../releases), but expect rough edges. Mods on another disk haven't been tried in the real game yet, so start with one small map.
 
 ## What it does
 
@@ -32,7 +32,7 @@ This is an early version. The VR controller buttons haven't been tested with a h
 
 ## Install
 
-1. Download `MarrowLauncher-…-setup.exe` from [the newest release](../../releases/latest).
+1. Download `MarrowLauncher-…-setup.exe` from [the newest release](../../releases).
 2. Windows may say **Windows protected your PC**, because this project has no paid certificate. First check that you have the real file: open PowerShell in your downloads folder, run this, and compare the result with the SHA-256 on the release page.
 
    ```powershell
@@ -41,13 +41,13 @@ This is an early version. The VR controller buttons haven't been tested with a h
 
 3. If they match, choose **More info**, then **Run anyway**. If they don't, delete the file.
 
-It installs for your user only and needs no administrator. When there is a new version, the launcher shows **Update**, and nothing installs until you press it.
+It installs for your user only and needs no administrator. This version can't update itself, so look here for newer ones.
 
 To uninstall, use Apps in Windows' settings. Your mods, clips and photos stay.
 
 ## Privacy
 
-- It has no ads and sends no usage data. It goes online for mods, pictures and updates.
+- It has no ads and sends no usage data. It goes online for mods and pictures.
 - Your mod.io token is kept in Windows Credential Manager, and the launcher only reads from your account.
 - Clips record only BONELAB's window and sound, and only while it runs. The microphone is off until you turn it on.
 
