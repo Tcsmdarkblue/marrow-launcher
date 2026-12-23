@@ -1,0 +1,62 @@
+<p align="center"><img src="pictures/icon.png" width="96" alt=""></p>
+<h1 align="center">Marrow Launcher</h1>
+<p align="center">A free, unofficial Windows launcher for the Steam version of BONELAB.<br>Install mods, start the game and save clips in one app.</p>
+
+<p align="center"><img src="pictures/home.png" width="860" alt="The Home screen, with Play, Open files and Delete"></p>
+
+> **No download yet.** The first version is still being tested. It will appear under [Releases](../../releases).
+
+## What it does
+
+- **Mods without copying files.** Browse Thunderstore and mod.io, and install a mod with everything it needs, including MelonLoader.
+- **You pick the disk.** Put each map, avatar or item on the disk you want, and move it later.
+- **Profiles.** Keep several sets of mods and switch between them. Vanilla runs the game without the mods you installed here.
+- **Clips and photos.** Save the last 30 seconds with a key or a VR controller button, then watch and trim them.
+- **Delete what you don't want.** Choose mods, saves or the game. Saves are backed up first, and you can restore them.
+- **Your look.** Three themes, your own pictures and a liquid glass option.
+
+| Browse mods | Pick a disk |
+| --- | --- |
+| ![Browsing Thunderstore](pictures/browse.png) | ![Picking the disk for a map](pictures/disk.png) |
+
+The mods in the second picture are made-up examples.
+
+## What you need
+
+- Windows 10 or 11, and BONELAB on Steam
+- For code mods: Microsoft's .NET 6 Runtime (x64). The launcher tells you if it's missing.
+- For mod.io: a free account and an access token with read access, made on <https://mod.io/me/access>
+- For clips: a graphics card that can record video, which nearly all can. The game's sound needs Windows 10 version 2004 or newer.
+
+This is an early version. The VR controller buttons haven't been tested with a headset yet.
+
+## Install
+
+1. Download `MarrowLauncher-…-setup.exe` from [the newest release](../../releases/latest).
+2. Windows may say **Windows protected your PC**, because this project has no paid certificate. First check that you have the real file: open PowerShell in your downloads folder, run this, and compare the result with the SHA-256 on the release page.
+
+   ```powershell
+   Get-FileHash .\MarrowLauncher-*-setup.exe
+   ```
+
+3. If they match, choose **More info**, then **Run anyway**. If they don't, delete the file.
+
+It installs for your user only and needs no administrator. When there is a new version, the launcher shows **Update**, and nothing installs until you press it.
+
+To uninstall, use Apps in Windows' settings. Your mods, clips and photos stay.
+
+## Privacy
+
+- It has no ads and sends no usage data. It goes online for mods, pictures and updates.
+- Your mod.io token is kept in Windows Credential Manager, and the launcher only reads from your account.
+- Clips record only BONELAB's window and sound, and only while it runs. The microphone is off until you turn it on.
+
+## Something not working?
+
+[Open an issue](../../issues/new/choose). In the launcher, **Settings** has **Save report**, which makes a text file you can attach. Read it before you share it: it holds versions, your mod list and recent errors, not your token or user name.
+
+Never post your mod.io token.
+
+---
+
+Not affiliated with or endorsed by Stress Level Zero, mod.io or Thunderstore. BONELAB, its logo and its pictures belong to Stress Level Zero. Mods belong to the people who made them.
