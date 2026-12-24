@@ -1,0 +1,132 @@
+{
+  "revision": 2,
+  "servers": [
+    { "name": "Modding Discord", "link": "https://discord.gg/monkemod" }
+  ],
+  "bepinex": {
+    "version": "5.4.23.6",
+    "url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip",
+    "size": 642076,
+    "sha256": "6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755",
+    "core": "780f175821781c14fdc349bf214603b7bab594ac556aecb1f6679b80248133f0"
+  },
+  "mods": [
+    {
+      "id": "utilla",
+      "name": "Utilla",
+      "author": "legoandmars and others",
+      "about": "Lets you join modded lobbies. Many other mods build on it.",
+      "page": "https://github.com/sirkingbinx/Utilla",
+      "version": "1.7.3",
+      "url": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll",
+      "file": "Utilla.dll",
+      "size": 46592,
+      "sha256": "4c64753e6f3609a40ca5d86e6033b134f915474ec7387d3fd517a95f255de813",
+      "needs": []
+    },
+    {
+      "id": "gorilla-shirts",
+      "name": "Gorilla Shirts",
+      "author": "dev9998",
+      "about": "Custom shirts, picked at a stand in the stump. It loads its shirts from GitHub.",
+      "page": "https://github.com/developer9998/GorillaShirts",
+      "version": "2.4.10",
+      "url": "https://github.com/developer9998/GorillaShirts/releases/download/2.4.10/GorillaShirts.dll",
+      "file": "GorillaShirts.dll",
+      "size": 2557440,
+      "sha256": "8c4093b67b07a6c5f87a9e49a97809132d63c60308b66059dca0e7e0a883f10a",
+      "needs": ["gorilla-library"]
+    },
+    {
+      "id": "ii-cam-mod",
+      "name": "ii's Camera Mod",
+      "author": "iiDk",
+      "about": "A camera you can hold and place, for better videos.",
+      "page": "https://github.com/iiDkRemastered/iiCamMod",
+      "version": "1.0.0",
+      "url": "https://github.com/iiDkRemastered/iiCamMod/releases/download/1.0.0/iiCamMod.dll",
+      "file": "iiCamMod.dll",
+      "size": 98816,
+      "sha256": "8e2e757927273539d5d11cb7eb5d36850d9833515f462215a01ed8ea0d13d8a0",
+      "needs": []
+    },
+    {
+      "id": "casting-should-be-free",
+      "name": "Casting Should Be Free",
+      "author": "HanSolo1000Falcon",
+      "about": "Watch and film other players from your PC screen. Its time of day setting doesn't work in the current game.",
+      "page": "https://github.com/hamburbur-org/Casting-Should-Be-Free",
+      "version": "1.2.0",
+      "url": "https://github.com/hamburbur-org/Casting-Should-Be-Free/releases/download/V1.2.0/CastingShouldBeFree.dll",
+      "file": "CastingShouldBeFree.dll",
+      "size": 2321920,
+      "sha256": "146b6998690f6ef859baeb452a263d7d1a7e05127ee31030b68c0d6414444380",
+      "needs": []
+    },
+    {
+      "id": "oculus-report-menu",
+      "name": "OculusReportMenu",
+      "author": "bingus",
+      "about": "The Quest's portable leaderboard for muting and reporting. Press both top buttons to open it.",
+      "page": "https://github.com/sirkingbinx/OculusReportMenu",
+      "version": "2.4.0",
+      "url": "https://github.com/sirkingbinx/OculusReportMenu/releases/download/v2.4.0/OculusReportMenu.BepInEx.dll",
+      "file": "OculusReportMenu.BepInEx.dll",
+      "size": 12288,
+      "sha256": "41c1e12e043118ace50125977982555cd22a977d5540c8e5ac5fc1cc7cbb0ab6",
+      "needs": []
+    },
+    {
+      "id": "too-much-info",
+      "name": "Too Much Info",
+      "author": "iiDk",
+      "about": "Shows more about each player on their name tag.",
+      "page": "https://github.com/iireborn/TooMuchInfo",
+      "version": "1.2.3",
+      "url": "https://github.com/iireborn/TooMuchInfo/releases/download/1/TooMuchInfo.dll",
+      "file": "TooMuchInfo.dll",
+      "size": 25600,
+      "sha256": "29a63c3975131d515fce7b667260321f6a11292e199a52302d3085bcc9204a6c",
+      "needs": []
+    },
+    {
+      "id": "gorilla-mirror",
+      "name": "Gorilla Mirror",
+      "author": "skaifrx",
+      "about": "A mirror next to the wardrobe, only for you.",
+      "page": "https://github.com/skaifrx/GorillaMirror",
+      "version": "1.0.0",
+      "url": "https://github.com/skaifrx/GorillaMirror/releases/download/v1.0/GorillaMirror.dll",
+      "file": "GorillaMirror.dll",
+      "size": 33792,
+      "sha256": "6114f5c112cb1729d8870d4343a29f9f6ac5c36cffac71ed5570a3bd10f51aa6",
+      "needs": []
+    },
+    {
+      "id": "quick-leave",
+      "name": "Quick Leave",
+      "author": "quoote",
+      "about": "Press B twice to leave the room.",
+      "page": "https://github.com/quoote/QuickLeave",
+      "version": "1.0.0",
+      "url": "https://github.com/quoote/QuickLeave/releases/download/1.0.0/QuickLeave.dll",
+      "file": "QuickLeave.dll",
+      "size": 5632,
+      "sha256": "ffb50823bcbd6d055d99d128757afa95e1182f4d8a1aff4324ba85a7c60700e4",
+      "needs": []
+    },
+    {
+      "id": "gorilla-library",
+      "name": "GorillaLibrary",
+      "author": "Gorilla Tag Modding Hub",
+      "about": "Shared parts that other mods need. It does little on its own.",
+      "page": "https://github.com/GorillaTagModdingHub/GorillaLibrary",
+      "version": "1.1.1",
+      "url": "https://github.com/GorillaTagModdingHub/GorillaLibrary/releases/download/1.1.1/GorillaLibrary.dll",
+      "file": "GorillaLibrary.dll",
+      "size": 115712,
+      "sha256": "112fbfa83825dfd13a71210ac5236fa5b9245a779ece2d314718e0924173dd3f",
+      "needs": []
+    }
+  ]
+}
